@@ -1,0 +1,1 @@
+https://github.com/mhtvsSFrpHdE/yet-another-gpu-partition-guide/issues/11
