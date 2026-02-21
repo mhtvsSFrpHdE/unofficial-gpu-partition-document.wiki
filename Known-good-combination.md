@@ -4,7 +4,7 @@ https://github.com/mhtvsSFrpHdE/unofficial-gpu-partition-document/blob/main/01_G
 ## Dec 22, 2025
 - Host OS Windows 11 `25H2 26200.7462`
 - Guest OS Windows 11 `25H2 26200.7462`
-- Nvidia Game Ready/Studio driver `581.57` (1)
+- Nvidia Game Ready/Studio driver `581.57`
 
 ## Sep 3, 2025
 - Host OS Windows 11 build `26100.4946`
