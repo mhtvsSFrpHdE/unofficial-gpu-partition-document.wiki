@@ -1,6 +1,11 @@
 ## Latest (Feb 21, 2026)
 https://github.com/mhtvsSFrpHdE/unofficial-gpu-partition-document/blob/main/01_GetAndSetHost.md#known-good-combination
 
+## Apr 19, 2022
+- Host OS Windows 11 `25H2 26200.7840`
+- Guest OS Windows 11 `25H2 26200.7840`
+- Nvidia Game Ready/Studio driver `577.00/581.57`
+
 ## Dec 22, 2025
 - Host OS Windows 11 `25H2 26200.7462`
 - Guest OS Windows 11 `25H2 26200.7462`
