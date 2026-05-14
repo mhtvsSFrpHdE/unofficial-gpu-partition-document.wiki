@@ -1,5 +1,10 @@
-## Latest (Apr 19, 2026)
+## Latest (May 19, 2026)
 https://github.com/mhtvsSFrpHdE/unofficial-gpu-partition-document/blob/main/01_GetAndSetHost.md#known-good-combination
+
+## Apr 19, 2026
+- Host OS Windows 11 `25H2 26200.7840`
+- Guest OS Windows 11 `25H2 26200.7840` / `24H2 26100.7840`
+- Nvidia GeForce Security Update Driver `582.28`
 
 ## Feb 21, 2026
 - Host OS Windows 11 `25H2 26200.7840`
